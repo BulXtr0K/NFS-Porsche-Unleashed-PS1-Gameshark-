@@ -1,0 +1,196 @@
+List of Cars:
+001- 1976 924 Coupe
+002- 1986 924 5 Coupe
+003- 1981 924 Turbo Coupe
+004- 1981 924 Carrera GT Coupe
+005- 1956 550 A Spyder
+006- 1946 550 Panamericana Spyder
+007- 1978 928 Coupe
+008- 1985 928 5 Coupe
+009- 1992 928 GT5 Coupe
+00A- 1994 911 Carrera (993)Cabriolet
+01A- 1995 911 Carrera (993)Cabriolet
+02A- 1994 911 Carrera (993)Coupe
+032- 1995 911 Carrera 4 (993) Coupe
+03A- 1995 911 Carrera R5 (993) Coupe
+03F- 1996 911 Carrera (993) Targa
+04F- 1995 911 Turbo 3.6 (996) Coupe
+053- 1997 911 Carrera 5 3.6 (993) Coupe
+05A- 1996 911 Carrera 45(993) Coupe
+05E- 1998 911 GT2 (993) Coupe
+05F- 1976 911 Turbo (930) Coupe
+060- 1978 911 Turbo 3.3 (930) Coupe
+061- 1970 914 1.7 Roadster
+064- 1948 356 No. 1 Roadster
+065- 1970 917K Short Tail Coupe
+066- 1998 911 GT1 (Race) Coupe
+067- 1987 959 Coupe
+06A- 1991 944 Turbo Cabriolet
+06C- 1989 944 52 Cabriolet
+06E- 1990 944 Turbo Coupe
+06F- 1989 944 52 Coupe
+070- 1987 944 5 Coupe
+071- 1982 944 Coupe
+072- 2000 911 Carrera (996) Cabriolet
+074- 2000 911 Carrera 4 (996) Cabriolet
+076- 2000 911 Carrera (996) Coupe
+078- 2000 911 Carrera 4 (996) Coupe
+07A- 1999 911 GT3 (996) Coupe
+07B- 1992 968 Cabriolet
+07D- 1992 968 Coupe
+07E- 1992 968 C5 Coupe
+07F- 1993 911 Turbo 5 Coupe
+080- 1965 911 Coupe
+081- 1967 911 Coupe
+082- 1967 911 5 Coupe
+083- 1967 911 5 2.4 Coupe
+084- 1973 911 Carrera R5 Coupe
+085- 1967 911 Targa
+087- 1967 911 5 Targa
+089- 1967 911 5 2.4 Targa
+08A- 1972 911 5 2.4 Coupe
+08B- 2000 Boxter Roadster
+090- 2000 Boxter 5 Roadster
+095- 1990 911 Carrera 2 (964) Cabriolet
+0A1- 1990 911 Carrera 4 (964) Cabriolet
+0AD- 1993 911 Carrera 2 (964) Speedster
+0B9- 1990 911 Carrera 2 (964) Coupe
+0BF- 1992 911 Carrera R5 (964) Coupe
+0C5- 1989 911 Carrera 4 (964) Coupe
+0CB- 1990 911 Carrera 2 (964) Targa
+0D7- 1990 911 Carrera 4 (964) Targa
+0E3- 1991 911 Turbo 3.3 (964) Coupe
+0E9- 1992 911 Turbo 5 (964) Coupe
+0EC- 1993 911 Carrera R5 3.8 (964) Coupe
+0EF- 1993 911 Turbo 3.6 (964) Coupe
+0F2- 2000 911 Turbo (996)Coupe
+0F3- 1997 911 GT2 (Race) Coupe
+0F4- 1998 911 GT3 (Race) Coupe
+0F5- 1950 356 1100 Coupe
+0F6- 1950 356 1100 Cabriolet
+0F8- 1956 356A 1300 Coupe
+0F9- 1956 356A 1600 Cabriolet
+0FB- 1956 356A 1600 Super Speedster
+0FD- 1962 356B 1600 Coupe
+0FE- 1962 356B 1600 Super Cabriolet
+100- 1962 356B 1600 Super 90 Roadster
+
+Traffic/Cop Cars:
+12C- MT Sco1
+12D- MT Sco2
+12E- MT Sco3
+12F- MT Jap1
+130- MT Jap2
+131- MT Jap3
+153- Cop Car 1* (Scotland Gold)
+154- Cop Car 2* (Scotland Modern)
+155- Cop Car 3* (USA Gold)
+156- Cop Car 4* (USA Modern)
+157- Cop Car 5* (USA Classic)
+158- Cop Car 6* (France Gold)
+159- Cop Car 7* (France Modern)
+15A- Cop Car 8* (France Classic)
+15B- Cop Car 9* (Germany Gold)
+15C- Cop Car 10* (Germany Modern)
+15D- Cop Car 11* (Germany Classic)
+15E- Cop Car 12* (Japan Modern)
+15F- GT Sco1
+160- GT Sco2
+161- GT Sco3
+162- MT Fra1
+163- Mt Fra2
+164- MT Fra3
+166- GT Fra2
+167- GT Fra3
+168- CT Fra1
+169- MT USA1
+16A- MT USA2
+16B- MT USA3
+16C- GT USA1
+16D- CT USA1
+16E- MT Ger1
+16F- MT Ger2
+170- MT Ger3
+171- GT Ger1
+172- CT Ger1
+
+Track Zone Modifier
+800C0BFC 00??
+
+List of Tracks/Free Roams:
+
+-France-
+00- France Free Roam (Quick Races)
+01- France Free Roam (Evolution Mode) (Modern)
+21- France Free Roam (Evolution Mode) (Gold)
+37- France Free Roam (Evolution Mode) (Classic)
+02- France Track 1 (Modern)
+03- France Track 2 (Rain) (Modern)
+04- France Track 3 (Sunset) (Modern)
+05- France Track 4 (Night) (Modern)
+22- France Track 5 (Rain) (Gold)
+23- France Track 6 (Gold)
+24- France Track 7 (Gold)
+25- France Track 8 (Gold)
+38- France Track 9 (Night) (Classic)
+39- France Track 10 (Classic)
+3A- France Track 11 (Classic)
+3B- France Track 12 (Classic)
+
+-U.S.A.-
+3C- USA Free Roam (Evolution Mode) (Classic)
+26- USA Free Roam (Evolution Mode) (Gold)
+06- USA Free Roam (Evolution Mode) (Modern)
+07- USA Free Roam (Quick Race)
+09- USA Track 1 (Modern)
+0A- USA Track 2 (Sunset) (Modern)
+0B- USA Track 3 (Rain) (Modern)
+28- USA Track 4 (Gold)
+29- USA Track 5 (Rain) (Gold)
+2A- USA Track 6 (Gold)
+3E- USA Track 7 (Classic)
+3F- USA Track 8 (Classic)
+
+-Germany-
+2B- Germany Free Roam (Evolution Mode) (Gold)
+0C- Germany Free Roam (Quick Race)
+40- Germany Free Roam (Evolution Mode) (Classic)
+0D- Germany Free Roam (Secret) (Modern)
+10- Germany Track 1 (Modern)
+11- Germany Track 2 (Modern)
+41- Germany Track 3 (Classic)
+42- Germany Track 4 (Classic)
+43- Germany Track 5 (Classic)
+44- Germany Track 6 (Classic)
+0E- Germany Track 8 (Night) (Modern)
+0F- Germany Track 9 (Quick Race)
+2C- Germany Track 10 (Gold)
+2D- Germany Track 11 (Gold)
+2E- Germany Track 12 (Gold)
+2F- Germany Track 13 (Gold)
+
+-Scotland-
+12- Scotland Free Roam (Evolution Mode) (Modern)
+30- Scotland Free Roam (Evolution Mode) (Gold)
+13- Scotland Free Roam (Quick Race)
+14- Scotland Track 1 (Rain) (Modern)
+15- Scotland Track 2 (Rain) (Modern)
+16- Scotland Track 3 (Day) (Modern)
+17- Scotland Track 4 (Sunset) (Modern)
+31- Scotland Track 5 (Gold)
+32- Scotland Track 6 (Gold)
+33- Scotland Track 7 (Night) (Gold)
+34- Scotland Track 8 (Gold)
+
+-Japan-
+18- Japan Free Roam (Evolution Mode)
+19- Japan Free Roam (Quick Race)
+1A- Japan Track 1
+1C- Japan Track 2
+
+-Circuits-
+20- Circuit (Modern)
+1E- Circuit 2 (Modern)
+1F- Circuit 3 (Modern)
+35- Circuit (Gold)
+45- Circuit (Classic)
