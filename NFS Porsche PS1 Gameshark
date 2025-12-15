@@ -1,3 +1,13 @@
+800C0C1C 0???- Player 1 Car Modifier
+800C0C3C 0???- Player 2/CPU/Cop Car Modifier
+800C0C5C 0???- Player 3/CPU/Traffic Car Modifier
+800C0C7C 0???- Player 4/CPU/Traffic Car Modifier
+
+800BD9DC 00??- Laps left Modifier Player 1 Quick Race Mode
+800BDA40 00??- Laps left Modifier Player 2/CPU Quick Race Mode
+800BDAA4 00??- Laps left Modifier Player 3/CPU Quick Race Mode
+800BDB08 00??- Laps left Modifier player 4/CPU Quick Race Mode
+
 List of Cars:
 001- 1976 924 Coupe
 002- 1986 924 5 Coupe
